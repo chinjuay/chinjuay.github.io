@@ -34,7 +34,6 @@
 - Git / GitHub  
 - Visual Studio Code  
 - Linux (พื้นฐาน)  
-- Figma (ออกแบบ UI เบื้องต้น)  
 
 ### 🔸 Cybersecurity & Networking
 - พื้นฐานการรักษาความปลอดภัยระบบ (System Security Basics)  
